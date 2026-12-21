@@ -1,0 +1,17 @@
+# Java / Gradle build output
+.build/
+.gradle/
+**/build/
+**/run/
+*.class
+*.log
+# IDE and OS metadata
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+# Local credentials and environment
+.env
+.env.*
+local.properties

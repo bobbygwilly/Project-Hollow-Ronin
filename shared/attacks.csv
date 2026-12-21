@@ -1,0 +1,8 @@
+id,name,phase,windup,active,recovery,range,damage,travel,lift,spin,staffMode,staffTravel
+sweep,Living staff sweep,1,18,8,24,2.0,12,0,0,360,remote,4
+vault,Unarmed vault kick,1,19,5,24,3.0,16,3.0,1.5,0,hover,0
+slam,Recall flip slam,2,24,5,28,4.2,22,2.0,2.3,360,recall,0
+dash,Shadow rush,2,15,4,21,2.6,18,5.5,0.2,0,hover,0
+recall,Phantom recall strike,2,24,7,26,2.2,20,1.0,0,90,return,5
+cyclone,Remote staff cyclone,3,24,12,30,3.0,25,0,0,720,remote,4.5
+ascend,Ascension strike,4,28,6,34,5.5,32,3.0,3.0,360,recall,0

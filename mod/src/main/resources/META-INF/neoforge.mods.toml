@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+[[mods]]
+modId="hollow_ronin"
+version="0.1.0-dev"
+displayName="Hollow Ronin (development scaffold)"
+description="Standalone boss combat experiment; entity integration pending."
+[[dependencies.hollow_ronin]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2,26.1.3)"
+ordering="NONE"
+side="BOTH"
+
